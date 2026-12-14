@@ -1,0 +1,5 @@
+dataset:
+  name: visa
+  root: /root/autodl-tmp/data/VisA
+  protocol: official
+  preserve_tiny_gt: true

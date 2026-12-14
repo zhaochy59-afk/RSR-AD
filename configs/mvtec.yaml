@@ -1,0 +1,4 @@
+dataset:
+  name: mvtec
+  root: /root/autodl-tmp/data/mvtec_anomaly_detection
+  protocol: official
