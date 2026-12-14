@@ -2,8 +2,6 @@
 
 **Training-free, single-query zero-shot industrial anomaly detection and localization**
 
-Chengyan Zhao, Rui Yang, Chenxi Zhang  
-School of Artificial Intelligence, Sun Yat-sen University
 
 ## Overview
 
